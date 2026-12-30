@@ -32,7 +32,7 @@ TRACKING_URI = os.getenv(
 )
 
 mlflow.set_tracking_uri(TRACKING_URI)
-mlflow.set_experiment("ticket-router-fde")
+mlflow.set_experiment("ticket-router")
 
 def main():
     train_df = pd.read_csv(TRAIN_FILE)
